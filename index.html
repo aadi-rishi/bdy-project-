@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>For My Choti ❤️</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css"
+          rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+<body>
+
+<div id="night-sky">
+    <div class="moon"></div>
+    <div id="stars"></div>
+</div>
+<div id="balloons"></div>
+<!-- =====================================================
+                    Animated Background
+===================================================== -->
+
+<div id="gradient-bg"></div>
+
+
+<div id="sparkles"></div>
+
+<div id="petals"></div>
+
+<div id="hearts"></div>
+
+<div id="particles"></div>
+
+<div id="lightOverlay"></div>
+
+<div id="cursor-glow"></div>
+
+<!-- =====================================================
+                        MUSIC
+===================================================== -->
+
+<audio id="bgMusic" loop>
+
+    <source src="music/song.mp3"
+            type="audio/mpeg">
+
+</audio>
+
+<button id="musicBtn">
+
+    🎵
+
+</button>
+
+<!-- =====================================================
+                        LOADER
+===================================================== -->
+
+<section id="loader">
+
+    <div class="loader-content">
+
+        <div class="loader-heart">
+
+            ❤️
+
+        </div>
+
+        <h1>
+
+            For My Choti
+
+        </h1>
+
+        <p>
+
+            Preparing something special...
+
+        </p>
+
+    </div>
+
+</section>
+
+<!-- =====================================================
+                    WELCOME
+===================================================== -->
+
+<section id="welcome" class="hidden">
+
+    <div class="glass-card"
+         data-aos="zoom-in">
+
+        <h1>
+
+            Hello Choti ❤️
+
+        </h1>
+
+        <h2>
+
+            Happy Birthday
+
+        </h2>
+
+        <p>
+
+            This isn't just a website.
+
+            It's a small collection of memories,
+            smiles,
+            and love made specially for you.
+
+        </p>
+
+        <button id="startBtn">
+
+            Start Surprise 🎁
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- =====================================================
+                PASSWORD
+===================================================== -->
+
+<section id="passwordSection"
+         class="hidden">
+
+    <div class="glass-card password-card">
+
+        <h2>
+
+            🔐 Secret Password
+
+        </h2>
+
+        <p>
+
+            Only my little sister knows this.
+
+        </p>
+
+        <input
+
+            type="password"
+
+            id="passwordInput"
+
+            placeholder="Enter Password">
+
+        <button id="passwordBtn">
+
+            Unlock ❤️
+
+        </button>
+
+        <p id="passwordMessage"></p>
+
+    </div>
+
+</section>
+<!-- =====================================================
+                    GIFT SECTION
+===================================================== -->
+
+<section id="giftSection" class="hidden">
+
+    <div class="gift-container">
+
+        <div id="giftBox" class="gift-box">
+
+            <div class="gift-lid"></div>
+
+            <div class="gift-body"></div>
+
+            <div class="gift-ribbon-v"></div>
+
+            <div class="gift-ribbon-h"></div>
+
+            <div class="gift-glow"></div>
+
+            <div class="gift-shadow"></div>
+
+        </div>
+
+        <h2>
+
+            A Special Gift Awaits...
+
+        </h2>
+
+        <p>
+
+            Click the gift to open your surprise ❤️
+
+        </p>
+
+    </div>
+
+</section>
+
+<!-- =====================================================
+                ENVELOPE SECTION
+===================================================== -->
+
+<section id="envelopeSection" class="hidden">
+
+    <div class="envelope-wrapper">
+
+        <div id="envelope" class="envelope">
+
+            <div class="envelope-back"></div>
+
+            <div class="envelope-front"></div>
+
+            <div class="envelope-flap"></div>
+
+            <div class="letter-icon">
+
+                💌
+
+            </div>
+
+        </div>
+
+        <h2>
+
+            One More Surprise...
+
+        </h2>
+
+        <p>
+
+            Click the envelope ❤️
+
+        </p>
+
+    </div>
+
+</section>
+
+<!-- =====================================================
+                    LETTER SECTION
+===================================================== -->
+
+<section id="letterSection" class="hidden">
+
+    <div class="letter-card">
+
+        <h1>
+
+            Dear Choti ❤️
+
+        </h1>
+
+        <div id="typewriter">
+
+            <!-- JavaScript will type the letter here -->
+
+        </div>
+
+        <button id="nextGallery">
+
+            Our Memories 📸
+
+        </button>
+
+    </div>
+
+</section>
+<!-- =====================================================
+                    GALLERY SECTION
+===================================================== -->
+
+<section id="gallerySection" class="hidden">
+
+    <h1 class="gallery-title">
+
+        Our Beautiful Memories ❤️
+
+    </h1>
+
+    <div class="gallery">
+
+        <img src="images/photo1.jpg" alt="Memory 1">
+        <img src="images/photo2.jpg" alt="Memory 2">
+        <img src="images/photo3.jpg" alt="Memory 3">
+        <img src="images/photo4.jpg" alt="Memory 4">
+        <img src="images/photo5.jpg" alt="Memory 5">
+        <img src="images/photo6.jpg" alt="Memory 6">
+        <img src="images/photo7.jpg" alt="Memory 7">
+        <img src="images/photo8.jpg" alt="Memory 8">
+        <img src="images/photo9.jpg" alt="Memory 9">
+        <img src="images/photo10.jpg" alt="Memory 10">
+
+    </div>
+
+    <button id="nextTimeline">
+
+        Continue ❤️
+
+    </button>
+
+</section>
+
+<!-- =====================================================
+                    LIGHTBOX
+===================================================== -->
+
+<div id="lightbox">
+
+    <span id="closeLightbox">&times;</span>
+
+    <img src="" alt="Preview">
+
+</div>
+
+<!-- =====================================================
+                    TIMELINE
+===================================================== -->
+
+<section id="timelineSection" class="hidden">
+
+    <h1 class="timeline-title">
+
+        Our Journey ❤️
+
+    </h1>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+
+            🌸 Childhood Memories
+
+        </div>
+
+        <div class="timeline-item">
+
+            🎂 Birthday Celebrations
+
+        </div>
+
+        <div class="timeline-item">
+
+            😂 Funny Fights
+
+        </div>
+
+        <div class="timeline-item">
+
+            🤝 Always Together
+
+        </div>
+
+        <div class="timeline-item">
+
+            ❤️ Forever Family
+
+        </div>
+
+    </div>
+
+    <button id="finishBtn">
+
+        Final Surprise 🎆
+
+    </button>
+
+</section>
+
+<!-- =====================================================
+                FINAL SURPRISE
+===================================================== -->
+
+<section id="finalSection" class="hidden">
+
+    <div class="final-card">
+
+        <div class="final-heart">
+
+            ❤️
+
+        </div>
+
+        <h1>
+
+            Happy Birthday Choti ❤️
+
+        </h1>
+
+        <h2>
+
+            You'll Always Be
+
+            <br>
+
+            My Favorite Sister
+
+        </h2>
+
+        <p>
+
+            Thank you for filling my life with happiness.
+
+            <br><br>
+
+            No matter where life takes us,
+
+            you will always be my little sister.
+
+            <br><br>
+
+            Stay happy,
+
+            keep smiling,
+
+            and always chase your dreams.
+
+            <br><br>
+
+            ❤️ Love You Forever ❤️
+
+        </p>
+
+        <button id="replayBtn">
+
+            🔄 Replay Surprise
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- =====================================================
+                FIREWORKS
+===================================================== -->
+
+<canvas id="fireworksCanvas"></canvas>
+
+<div id="confettiContainer"></div>
+
+<!-- =====================================================
+                EXTERNAL LIBRARIES
+===================================================== -->
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/vanilla-tilt@1.8.1/dist/vanilla-tilt.min.js"></script>
+
+<!-- =====================================================
+                    MAIN JS
+===================================================== -->
+
+<script src="script.js"></script>
+
+<script>
+
+AOS.init({
+
+    duration:1200,
+
+    once:true
+
+});
+
+VanillaTilt.init(
+
+document.querySelectorAll(".glass-card"),
+
+{
+
+    max:10,
+
+    speed:400,
+
+    glare:true,
+
+    "max-glare":0.2,
+
+    scale:1.02
+
+}
+
+);
+
+</script>
+
+</body>
+
+</html>
